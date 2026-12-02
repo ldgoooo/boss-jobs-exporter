@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "岗位与公司采集助手",
+  "version": "0.2.0",
+  "description": "在普通 Chrome 中按关键词、城市和数量读取 BOSS 岗位与公司页面，导出 JSON/CSV。",
+  "permissions": [
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.zhipin.com/*"
+  ],
+  "action": {
+    "default_title": "打开岗位采集助手",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}

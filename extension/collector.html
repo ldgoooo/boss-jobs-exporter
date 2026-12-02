@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>岗位与公司采集助手</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+  <h1>岗位与公司采集</h1>
+  <p>使用当前 Chrome 中的 BOSS 登录状态。采集时请保持此页打开。</p>
+  <form id="form">
+    <label>关键词<input id="keyword" value="AI" required maxlength="100"></label>
+    <label>城市或地区<input id="city" value="苏州" placeholder="如苏州、江浙沪" required maxlength="30"></label>
+    <label>岗位数量<input id="limit" type="number" value="1" min="1" max="500" required></label>
+    <button id="start" type="submit">开始采集</button>
+    <button id="resume" type="button" disabled>继续上次采集</button>
+    <button id="stop" type="button" disabled>停止</button>
+  </form>
+  <section aria-live="polite"><h2 id="status">尚未开始</h2><p id="detail">建议先采集 1 条，确认结果后再增加数量。</p></section>
+  <div class="downloads"><button type="button" data-export="json" disabled>导出完整 JSON</button><button type="button" data-export="jobs" disabled>导出岗位 CSV</button><button type="button" data-export="companies" disabled>导出公司 CSV</button></div>
+  <div class="table-wrap"><table><thead><tr><th>岗位</th><th>公司</th><th>薪资</th><th>经验</th><th>学历</th></tr></thead><tbody id="rows"></tbody></table></div>
+  <p id="errors"></p>
+</main><script type="module" src="collector.mjs"></script></body></html>
