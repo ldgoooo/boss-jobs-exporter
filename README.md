@@ -14,6 +14,15 @@
 
 <https://chromewebstore.google.com/detail/npfbcakhpjehlonlhhlijnjgmpofpgjb?hl=zh-CN>
 
+### 下载 ZIP 安装
+
+**[下载 v0.2.0 扩展安装包](https://github.com/ldgoooo/boss-jobs-exporter/releases/download/v0.2.0/boss-jobs-exporter-0.2.0.zip)** · [查看 Release 与版本说明](https://github.com/ldgoooo/boss-jobs-exporter/releases/tag/v0.2.0)
+
+1. 下载 `boss-jobs-exporter-0.2.0.zip`，解压到一个你准备长期保留的文件夹。
+2. 在 Chrome 地址栏打开 `chrome://extensions`，开启 **开发者模式**。
+3. 点击 **加载已解压的扩展程序**，选择刚解压后包含 `manifest.json` 的文件夹。
+4. 固定扩展图标，先在 BOSS 直聘网站登录，再打开扩展开始使用。安装后请保留解压目录。
+
 ### 从源码安装
 
 1. 在本仓库点击 **Code → Download ZIP**，下载后解压。也可以运行下方的克隆命令。
